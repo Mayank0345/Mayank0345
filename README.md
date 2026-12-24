@@ -18,13 +18,7 @@
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mayank0345&label=Profile%20Views&color=3B82F6&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/Mayank0345?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMayank0345&query=%24.public_repos&label=Public%20Repos&color=7C3AED&style=for-the-badge&logo=github&logoColor=white" alt="Public Repositories" />
-  </a>
-  <a href="https://www.linkedin.com">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Mayank0345&label=Profile%20Views&color=3B82F6&style=for-the-badge" alt="Profile Views" />&nbsp;&nbsp;<a href="https://github.com/Mayank0345?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMayank0345&query=%24.public_repos&label=Public%20Repos&color=7C3AED&style=for-the-badge&logo=github&logoColor=white" alt="Public Repositories" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </div>
 
 <br />
@@ -57,9 +51,9 @@
     </td>
     <td width="40%" align="center" valign="middle">
       <img
-        src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"
-        width="330"
-        alt="Developer coding animation"
+        src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png"
+        width="210"
+        alt="3D developer laptop illustration"
       />
     </td>
   </tr>
@@ -140,19 +134,16 @@
 </h2>
 
 <div align="center">
-  <a href="https://github.com/Mayank0345/AI-Resume-Analyzer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mayank0345&repo=AI-Resume-Analyzer&theme=tokyonight&bg_color=0B1020&title_color=38BDF8&icon_color=7C3AED&text_color=CBD5E1&border_color=1E293B" alt="AI Resume Analyzer" />
-  </a>
-  <a href="https://github.com/Mayank0345/customer-churn-prediction">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mayank0345&repo=customer-churn-prediction&theme=tokyonight&bg_color=0B1020&title_color=38BDF8&icon_color=7C3AED&text_color=CBD5E1&border_color=1E293B" alt="Customer Churn Prediction" />
-  </a>
-  <br />
-  <a href="https://github.com/Mayank0345/real-time-telecom-dashboard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mayank0345&repo=real-time-telecom-dashboard&theme=tokyonight&bg_color=0B1020&title_color=38BDF8&icon_color=7C3AED&text_color=CBD5E1&border_color=1E293B" alt="Real-Time Telecom Dashboard" />
-  </a>
-  <a href="https://github.com/Mayank0345/click_cart_recommendation_system">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mayank0345&repo=click_cart_recommendation_system&theme=tokyonight&bg_color=0B1020&title_color=38BDF8&icon_color=7C3AED&text_color=CBD5E1&border_color=1E293B" alt="Shopwise AI Recommendation System" />
-  </a>
+  <table>
+    <tr>
+      <td align="center" valign="top"><a href="https://github.com/Mayank0345/AI-Resume-Analyzer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mayank0345&repo=AI-Resume-Analyzer&theme=tokyonight&bg_color=0B1020&title_color=38BDF8&icon_color=7C3AED&text_color=CBD5E1&border_color=1E293B" alt="AI Resume Analyzer" /></a></td>
+      <td align="center" valign="top"><a href="https://github.com/Mayank0345/customer-churn-prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mayank0345&repo=customer-churn-prediction&theme=tokyonight&bg_color=0B1020&title_color=38BDF8&icon_color=7C3AED&text_color=CBD5E1&border_color=1E293B" alt="Customer Churn Prediction" /></a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top"><a href="https://github.com/Mayank0345/real-time-telecom-dashboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mayank0345&repo=real-time-telecom-dashboard&theme=tokyonight&bg_color=0B1020&title_color=38BDF8&icon_color=7C3AED&text_color=CBD5E1&border_color=1E293B" alt="Real-Time Telecom Dashboard" /></a></td>
+      <td align="center" valign="top"><a href="https://github.com/Mayank0345/click_cart_recommendation_system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mayank0345&repo=click_cart_recommendation_system&theme=tokyonight&bg_color=0B1020&title_color=38BDF8&icon_color=7C3AED&text_color=CBD5E1&border_color=1E293B" alt="Shopwise AI Recommendation System" /></a></td>
+    </tr>
+  </table>
 </div>
 
 <br />
@@ -208,17 +199,6 @@
 
 <br />
 
-<div align="center">
-  <p><strong>Contribution Heatmap</strong></p>
-  <img
-    width="95%"
-    src="https://ghchart.rshah.org/38BDF8/Mayank0345"
-    alt="Mayank Rai's GitHub Contribution Chart"
-  />
-</div>
-
-<br />
-
 <!-- ==================== CONNECT WITH ME ==================== -->
 <h2>
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="Connect" width="28" />
@@ -226,15 +206,7 @@
 </h2>
 
 <div align="center">
-  <a href="https://www.linkedin.com">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Mayank0345">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
-  </a>
-  <a href="mailto:rai541004@gmail.com">
-    <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/Mayank0345"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:rai541004@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 <br />
