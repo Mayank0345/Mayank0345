@@ -18,7 +18,7 @@
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mayank0345&label=Profile%20Views&color=3B82F6&style=for-the-badge" alt="Profile Views" />&nbsp;&nbsp;<a href="https://github.com/Mayank0345?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMayank0345&query=%24.public_repos&label=Public%20Repos&color=7C3AED&style=for-the-badge&logo=github&logoColor=white" alt="Public Repositories" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Mayank0345&label=Profile%20Views&color=3B82F6&style=for-the-badge" alt="Profile Views" />&nbsp;&nbsp;<a href="https://github.com/Mayank0345?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMayank0345&query=%24.public_repos&label=Public%20Repos&color=7C3AED&style=for-the-badge&logo=github&logoColor=white" alt="Public Repositories" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mayank-rai-495a7b28a/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </div>
 
 <br />
@@ -206,7 +206,7 @@
 </h2>
 
 <div align="center">
-  <a href="https://www.linkedin.com"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/Mayank0345"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:rai541004@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mayank-rai-495a7b28a/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/Mayank0345"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:rai541004@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 <br />
